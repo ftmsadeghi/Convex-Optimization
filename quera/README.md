@@ -1,12 +1,12 @@
 # Quera course materials
 
-Archive of the materials posted on Quera for «بهینه‌سازی در علوم داده» (Optimization in Data Science), Tarbiat Modares University, spring 1403–04, taught by Prof. Mohammad Reza Eslahchi, with Fatemeh Sadeghi as teaching assistant. The course has finished and all submission deadlines have passed.
+Here I have archived the materials I posted on Quera for «بهینه‌سازی در علوم داده» (Optimization in Data Science), the course taught by Prof. Mohammad Reza Eslahchi at Tarbiat Modares University in spring 1403–04, where I was the teaching assistant. The course has finished and all submission deadlines have passed.
 
-No student submissions, grades or student lists are included here — only the course content posted by the teaching team. Quera held no downloadable attachments for this course: the lessons and assignments linked out to notebooks (already in this repository), to the Boyd & Vandenberghe textbook/slides, and to a project-topic sheet. Those external items are linked rather than copied.
+I have not included any student submissions, grades or student lists here — only the course content I posted. Quera held no downloadable attachments for this course: my lessons and assignments linked out to notebooks (already in this repository), to the Boyd & Vandenberghe textbook/slides, and to a project-topic sheet. I have linked those external items rather than copying them.
 
 ## Lessons (درسنامه‌ها)
 
-- [lessons.md](lessons.md) — Introduction (مقدمات), cvxpy, Regression, logistic regression and Project (پروژه), with links to the notebooks in this repository and to the Stanford EE364A / Boyd & Vandenberghe material the course followed.
+- [lessons.md](lessons.md) — Introduction (مقدمات), cvxpy, Regression, logistic regression and Project (پروژه), with links to my notebooks in this repository and to the Stanford EE364A / Boyd & Vandenberghe material we followed.
 
 ## Assignments
 
@@ -17,7 +17,7 @@ No student submissions, grades or student lists are included here — only the c
 
 ## Notebooks already in this repository
 
-The Quera lessons and assignments pointed to notebooks that now live here:
+My Quera lessons and assignments pointed to notebooks that now live here:
 
 - [`notebooks/cvxpy.ipynb`](../notebooks/cvxpy.ipynb)
 - [`notebooks/regression.ipynb`](../notebooks/regression.ipynb)
