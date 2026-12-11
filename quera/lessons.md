@@ -1,10 +1,10 @@
 # Lessons (درسنامه‌ها)
 
-The five lessons posted on Quera for «بهینه‌سازی در علوم داده» (Optimization in Data Science), spring 1403–04. Dates are the Quera posting dates.
+These are the five lessons I posted on Quera for «بهینه‌سازی در علوم داده» (Optimization in Data Science), spring 1403–04. Dates are the Quera posting dates.
 
 ## 1. مقدمات (Introduction) — 13 Bahman 1403
 
-Course introduction by Prof. Mohammad Reza Eslahchi, with Fatemeh Sadeghi as teaching assistant. Prerequisites: linear algebra; some Python is helpful.
+Course introduction for Prof. Mohammad Reza Eslahchi's course, where I was the teaching assistant. Prerequisites: linear algebra; some Python is helpful.
 
 Assessment (out of 20): homework and exercises 7, midterm 4, final exam 9.
 
@@ -14,7 +14,7 @@ References:
 - D. P. Bertsekas, *Convex Optimization Theory*
 - D. G. Luenberger and Y. Ye, *Linear and Nonlinear Programming*
 
-Lecture slides (Boyd & Vandenberghe / Stanford EE364A, linked rather than copied):
+Lecture slides (Boyd & Vandenberghe / Stanford EE364A — I have linked them rather than copying them):
 
 - [Chapter 1 — Introduction](https://web.stanford.edu/class/ee364a/lectures/intro.pdf)
 - [Chapter 2 — Convex sets](https://web.stanford.edu/class/ee364a/lectures/sets.pdf)
@@ -27,19 +27,19 @@ Lecture slides (Boyd & Vandenberghe / Stanford EE364A, linked rather than copied
 
 ## 2. cvxpy — 13 Bahman 1403
 
-Introduction to modelling convex problems with CVXPY. Notebook: [`notebooks/cvxpy.ipynb`](../notebooks/cvxpy.ipynb).
+My introduction to modelling convex problems with CVXPY. Notebook: [`notebooks/cvxpy.ipynb`](../notebooks/cvxpy.ipynb).
 
 ## 3. Regression — 12 Esfand 1403
 
-Least-squares / regression notebook: [`notebooks/regression.ipynb`](../notebooks/regression.ipynb).
+My least-squares / regression notebook: [`notebooks/regression.ipynb`](../notebooks/regression.ipynb).
 
 ## 4. logistic regression — 23 Esfand 1403
 
-Logistic regression implemented with CVXPY and with scikit-learn:
+I implemented logistic regression with CVXPY and with scikit-learn:
 
 - [`notebooks/Logistic_regression_cvxpy.ipynb`](../notebooks/Logistic_regression_cvxpy.ipynb)
 - [`notebooks/logistic_regression_sklearn.ipynb`](../notebooks/logistic_regression_sklearn.ipynb)
 
 ## 5. پروژه (Project) — 20 Ordibehesht 1404
 
-Students chose a project topic from a list of suggested topics (a shared sheet linked from Quera). The sheet is not archived here, as it may record individual students' topic choices.
+I asked the students to choose a project topic from my list of suggested topics (a shared sheet linked from Quera). I have not archived that sheet here, as it may record individual students' topic choices.
